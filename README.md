@@ -22,11 +22,15 @@
 ## 快速开始
 
 ```
-git clone https://github.com/yourname/hanzi-etymology
+git clone https://github.com/1070493967-sketch/hanzi-etymology
 cd hanzi-etymology
 ```
 
 或者直接看 `examples/` 下的字例拆解。
+
+### 五维一体
+
+每个汉字同时包含五个维度的信息：**形**（视觉结构）/ **声**（听觉韵律）/ **义**（语义概念）/ **源**（历史演化）/ **象**（认知意象）。
 
 ### 一个字的三层解码
 
